@@ -1,0 +1,8 @@
+node_modules/
+pkg/
+package-lock.json
+companion-module/*.tgz
+__pycache__/
+*.pyc
+# the release zip is attached to the GitHub release, not committed
+dist/*.zip

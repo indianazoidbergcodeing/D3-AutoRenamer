@@ -1,0 +1,23 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "disguise-layer-renamer",
+	"name": "Disguise Layer Renamer",
+	"shortname": "d3-rename",
+	"description": "Rename Disguise Designer layers to the file name of the media they play",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "",
+	"bugs": "",
+	"maintainers": [],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "Disguise",
+	"products": ["Designer"],
+	"keywords": ["media server", "d3", "layers"]
+}

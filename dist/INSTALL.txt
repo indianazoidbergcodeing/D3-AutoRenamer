@@ -1,0 +1,21 @@
+D3 AutoRenamer v0.4.0
+=====================
+
+This zip contains:
+  Layer_Renamer/                    the Designer plugin
+  disguise-layer-renamer-0.4.0.tgz  the Bitfocus Companion module
+
+DESIGNER PLUGIN
+  1. Copy the whole Layer_Renamer folder into a Designer plugins folder:
+       all projects : Documents\d3 Projects\common\plugins\
+       one project  : Documents\d3 Projects\<project>\plugins\
+  2. In Designer, open the Plugins menu and choose "Layer Renamer".
+  3. Click "More" for options. Untick auto-rename for live shows.
+  (Needs Designer Pro or a Disguise server.)
+
+COMPANION MODULE
+  1. In Companion, open Modules and import disguise-layer-renamer-0.4.0.tgz.
+  2. Connections > Add connection > "Disguise Layer Renamer"; enter the Designer IP.
+  3. Add a button with the "Rename selected layers..." or "Rename ALL layers..." action.
+
+Full documentation: README.md in the GitHub repository.

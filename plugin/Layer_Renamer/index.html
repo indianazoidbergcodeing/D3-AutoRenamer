@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="disguise-plugin-window-size" content="360,150"><meta name="disguise-plugin-window-min-size" content="220,90"><meta name="disguise-plugin-window-resizable" content="true">
+<title>Layer Renamer</title><link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css?v=1.6"></head>
+<body class="compact">
+<header>
+  <h1>Layer Renamer</h1><span class="ver">v0.4.0</span>
+  <span class="grow"></span>
+  <span id="conn" class="pill">…</span>
+  <button id="toggle" type="button" class="icon" title="Show / hide options and log" aria-expanded="false">▸ More</button>
+</header>
+<main>
+<div class="row">
+  <button id="renameSelected" type="button" class="primary">Rename selected</button>
+  <button id="renameAll" type="button">Rename all</button>
+</div>
+<div id="last" class="last dim" role="status" aria-live="polite">Ready.</div>
+
+<div id="details">
+  <p class="note">Renames content layers to the file name of the video / image they play.</p>
+  <section>
+    <label class="check"><input id="auto" type="checkbox" checked>Auto-rename layers added while this window is open</label>
+    <div class="sub">Checks every <input id="interval" type="number" min="1" max="60" value="3"> s.
+      Designer has no “layer added” event, so this polls. Untick it during a live show.</div>
+    <label class="check"><input id="keepExt" type="checkbox">Keep file extension (clip.mp4 instead of clip)</label>
+  </section>
+  <section>
+    <div class="sub">Add to the name (clip - Screen - Perspective):</div>
+    <label class="check"><input id="addScreen" type="checkbox">Mapping screen(s)</label>
+    <label class="check"><input id="addType" type="checkbox">Mapping type (Perspective, Cylindrical, Mesh, ...)</label>
+    <label class="check">Separator <input id="sep" type="text" value=" - " maxlength="6" spellcheck="false"></label>
+  </section>
+  <div class="row"><button id="probe" type="button">Diagnose selected layers</button><button id="clear" type="button">Clear log</button></div>
+  <ul id="log" aria-live="polite"></ul>
+</div>
+</main>
+<script src="app.js?v=1.6"></script>
+</body></html>

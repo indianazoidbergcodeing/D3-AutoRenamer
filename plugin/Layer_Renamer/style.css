@@ -1,0 +1,32 @@
+:root{color-scheme:dark;--bg:#14181f;--panel:#1c222c;--line:#2b3442;--text:#e6ebf2;--mute:#8d99ab;--accent:#4d8dff;--ok:#4cc38a;--bad:#ff6b6b}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--text);font:13px/1.4 "Segoe UI",system-ui,sans-serif;overflow:auto}
+header{display:flex;align-items:center;gap:8px;padding:6px 10px;border-bottom:1px solid var(--line)}
+.grow{flex:1}
+h1{margin:0;font-size:14px;font-weight:600;white-space:nowrap}
+main{padding:8px 10px;display:flex;flex-direction:column;gap:8px}
+.note{margin:0;color:var(--mute)}
+.row{display:flex;gap:6px;flex-wrap:wrap}
+.row button{flex:1 1 auto}
+button{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:6px;padding:6px 10px;font:inherit;cursor:pointer}
+button:hover{border-color:var(--accent)}
+button:disabled{opacity:.5;cursor:default}
+button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+button.icon{padding:2px 8px;font-size:12px;color:var(--mute)}
+section{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px 10px;display:flex;flex-direction:column;gap:6px}
+.check{display:flex;gap:8px;align-items:center}
+.sub{color:var(--mute);font-size:12px}
+input[type=text]{width:56px;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:4px;padding:2px 4px;font-family:Consolas,monospace}
+input[type=number]{width:52px;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:4px;padding:2px 4px}
+.pill{font-size:11px;padding:1px 8px;border-radius:99px;background:var(--panel);border:1px solid var(--line);color:var(--mute);white-space:nowrap}
+.pill.ok{color:var(--ok);border-color:var(--ok)}
+.pill.bad{color:var(--bad);border-color:var(--bad)}
+.last{font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:17px}
+.last.ok{color:var(--ok)}.last.bad{color:var(--bad)}.last.dim{color:var(--mute)}
+#details{display:flex;flex-direction:column;gap:10px}
+body.compact #details{display:none}
+#log{list-style:none;margin:0;padding:0;max-height:260px;overflow:auto;font:12px/1.5 Consolas,monospace;border:1px solid var(--line);border-radius:8px;background:#0f1319}
+#log li{padding:3px 10px;border-bottom:1px solid #1a212b;white-space:pre-wrap;word-break:break-word}
+#log li.ok{color:var(--ok)}#log li.bad{color:var(--bad)}#log li.dim{color:var(--mute)}
+.ver{font-size:11px;color:var(--mute)}
